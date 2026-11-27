@@ -16,7 +16,9 @@ Create a production build with `npm run build`.
 - Home
 - About
 - Services
+- Expertise
 - Projects & Impact
+- Insights
 - HODO
 - Books
 - Careers
